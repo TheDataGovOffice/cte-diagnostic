@@ -355,6 +355,54 @@
   }
   .secondary-card strong { color: var(--ink); font-weight: 500; }
 
+  /* Subscribe card */
+  .subscribe-card {
+    background: var(--ink);
+    color: var(--bg);
+    border-radius: 16px;
+    padding: 28px 26px;
+    margin-bottom: 28px;
+  }
+  .subscribe-eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  .subscribe-title {
+    font-family: var(--serif);
+    font-size: 24px;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+  .subscribe-body {
+    font-size: 14px;
+    line-height: 1.75;
+    font-weight: 300;
+    color: rgba(248,247,244,0.82);
+    margin-bottom: 20px;
+  }
+  .subscribe-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.12s;
+  }
+  .subscribe-btn:hover { background: var(--accent-dark); }
+  .subscribe-note {
+    font-size: 12px;
+    color: rgba(248,247,244,0.55);
+    margin-top: 12px;
+    font-weight: 300;
+  }
+
   /* CTA row */
   .cta-row {
     border-top: 1px solid var(--border);
@@ -627,8 +675,16 @@ function renderResult() {
           <strong>Secondary signal:</strong> Your answers also showed signs of being stuck in ${secondary.label}. Once you make progress on ${stage.shortLabel}, that's likely your next constraint.
         </div>` : ''}
 
+      <div class="subscribe-card">
+        <div class="subscribe-eyebrow">What happens next</div>
+        <div class="subscribe-title">Knowing you're stuck in ${stage.shortLabel} is the easy part.</div>
+        <p class="subscribe-body">Getting people to move is the hard part. Every week I write one story from inside the room: where governance stalled, what actually shifted it, and the move you can make on Monday.</p>
+        <a class="subscribe-btn" href="https://nobodyhastolistentoyou.substack.com/subscribe?utm_source=cte-diagnostic&utm_medium=web&utm_campaign=results" target="_blank" rel="noopener">Get the weekly story &rarr;</a>
+        <div class="subscribe-note">Free. Nobody Has to Listen to You, on Substack. Unsubscribe any time.</div>
+      </div>
+
       <div class="cta-row">
-        <div class="cta-text">More thinking like this at <a href="https://nobodyhastolistentoyou.substack.com" target="_blank" rel="noopener">Nobody Has to Listen to You</a></div>
+        <div class="cta-text">Want to compare with your team? Send them the diagnostic.</div>
         <button class="retake-btn" onclick="restart()">Retake diagnostic ↺</button>
       </div>
     </div>
